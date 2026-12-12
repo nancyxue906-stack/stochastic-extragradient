@@ -4,10 +4,10 @@ This project compares full-gradient extragradient (EG) with stochastic extragrad
 
 ## Project Materials
 
-- [Project Paper](Final Project Paper.pdf)
-- [Presentation Slides](slide gaoqixue.pdf)
+- [Project Paper](Final%20Project%20Paper.pdf)
+- [Presentation Slides](slide%20gaoqixue.pdf)
 - [Source Code](seg_experiments.py)
-- 
+  
 ## Run the experiments
 
 Open this folder in VS Code and use the integrated terminal. The quick run was tested with Python 3.12.
