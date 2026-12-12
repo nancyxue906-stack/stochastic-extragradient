@@ -2,6 +2,12 @@
 
 This project compares full-gradient extragradient (EG) with stochastic extragradient (SEG) methods on synthetic saddle-point problems. It examines how sample reuse, batch size, step sizes, and importance sampling affect convergence. The script generates all data locally.
 
+## Project Materials
+
+- [Project Paper](SEG_Paper.pdf)
+- [Presentation Slides](SEG_Presentation.pdf)
+- [Source Code](seg_experiments.py)
+- 
 ## Run the experiments
 
 Open this folder in VS Code and use the integrated terminal. The quick run was tested with Python 3.12.
