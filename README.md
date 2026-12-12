@@ -4,8 +4,8 @@ This project compares full-gradient extragradient (EG) with stochastic extragrad
 
 ## Project Materials
 
-- [Project Paper](SEG_Paper.pdf)
-- [Presentation Slides](SEG_Presentation.pdf)
+- [Project Paper](Final Project Paper.pdf)
+- [Presentation Slides](slide gaoqixue.pdf)
 - [Source Code](seg_experiments.py)
 - 
 ## Run the experiments
